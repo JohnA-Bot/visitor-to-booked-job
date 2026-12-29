@@ -1,6 +1,10 @@
 # Visitor to Booked Job
 
+![Project screenshot](screenshot.png)
+
 A demo landing page and enquiry flow showing how a website visitor becomes a booked job instead of a lost lead.
+
+**Live demo:** https://johna-bot.github.io/visitor-to-booked-job/
 
 ## The problem
 
