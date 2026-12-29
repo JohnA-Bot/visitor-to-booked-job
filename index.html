@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visitor to Booked Job</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow">CRM follow-up system</p>
+  <h1>Turn website visitors into booked jobs.</h1>
+  <p class="sub">Every enquiry gets an instant reply, a timed follow-up sequence and a tracked pipeline stage. No lead waits on memory.</p>
+  <form id="enquiry">
+    <label>Name <input name="name" required autocomplete="name"></label>
+    <label>Phone <input name="phone" required autocomplete="tel"></label>
+    <label>Email <input name="email" type="email" required autocomplete="email"></label>
+    <label>What do you need? <textarea name="message" rows="3"></textarea></label>
+    <button type="submit">Book my call</button>
+  </form>
+  <section id="result" aria-live="polite"></section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

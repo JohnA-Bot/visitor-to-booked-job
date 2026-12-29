@@ -1,0 +1,12 @@
+:root { --ink:#111; --accent:#ff6a00; --bg:#fff; --muted:#555; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:Arial, Helvetica, sans-serif; background:var(--bg); color:var(--ink); }
+main { max-width:720px; margin:0 auto; padding:64px 24px; }
+.eyebrow { color:var(--accent); font-weight:700; text-transform:uppercase; letter-spacing:.08em; }
+h1 { font-size:44px; line-height:1.05; margin:12px 0; }
+.sub { color:var(--muted); font-size:18px; line-height:1.5; }
+form { display:grid; gap:16px; margin-top:32px; }
+label { display:grid; gap:6px; font-weight:700; }
+input, textarea { padding:14px; border:1px solid #ddd; border-radius:10px; font:inherit; }
+button { background:var(--accent); color:#fff; border:0; padding:16px; border-radius:10px; font-size:17px; font-weight:700; cursor:pointer; }
+#result { margin-top:24px; line-height:1.6; }
